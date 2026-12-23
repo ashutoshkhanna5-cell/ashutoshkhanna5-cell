@@ -54,7 +54,7 @@ An AI system for customer support that predicts refund risk, classifies customer
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/l41lVsYDBC0UVQJCE/giphy.gif" width="220" alt="Mario" />
+<img src="https://media.giphy.com/media/l41lVsYDBC0UVQJCE/giphy.gif" width="320" alt="Mario" />
 
 <br/>
 
