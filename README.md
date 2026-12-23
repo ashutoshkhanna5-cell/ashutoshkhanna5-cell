@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6ec7,50:7873f5,100:42d392&height=200&section=header&text=Ashutosh%20Rajesh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Learner%20%C2%B7%20Vishlesan%20iHub%2C%20IIT%20Patna%20%C2%B7%20Aligarh%2C%20India&descAlignY=60&descSize=17" width="100%" />
+<img src="./assets/banner.webp" width="100%" alt="Ashutosh Rajesh - AI/ML Learner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF6EC7&center=true&vCenter=true&width=650&lines=Building+practical+AI+systems;Machine+Learning+%7C+NLP+%7C+GenAI;HR+to+AI%2FML+journey;Learning+in+public+%F0%9F%8C%B8" alt="Typing SVG" />
 
