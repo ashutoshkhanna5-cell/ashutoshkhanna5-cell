@@ -49,6 +49,23 @@ An AI system for customer support that predicts refund risk, classifies customer
 
 </div>
 
+
+### 🎮 Level Up
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/l41lVsYDBC0UVQJCE/giphy.gif" width="220" alt="Mario" />
+
+<br/>
+
+🍄 Collecting skills like coins · ⭐ Powering up with AI/ML · 🏰 Next level: AI Engineer
+
+<img src="https://img.shields.io/badge/Level-AI%2FML%20Learner-e52521?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Coins-Collected%20Daily-fbd000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/World-1--1%20Aligarh-049cd8?style=for-the-badge" />
+
+</div>
+
 ### Connect With Me
 
 <div align="center">
