@@ -78,15 +78,15 @@ Built with Python, FastAPI, scikit-learn, and sentence-transformers. Tested loca
 
 
 
-## ✈️ Contribution Flight Path
+## 🏔️ Contribution Mountains
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ashutoshkhanna5-cell&theme=react-dark&hide_border=true&bg_color=0d1117&color=ff6ec7&line=42d392&point=ffffff&area=true&custom_title=Ashutosh%27s%20Flight%20Path%20%E2%9C%88%EF%B8%8F" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ashutoshkhanna5-cell&theme=react-dark&hide_border=true&bg_color=0d1117&color=ff6ec7&line=42d392&point=ffffff&area=true&custom_title=Contribution%20Mountains%20%F0%9F%8F%94%EF%B8%8F" width="95%" />
 
 <br/>
 
-🛫 Takeoff from Aligarh ········ ✈️ Flying through AI/ML ········ 🛬 Landing: AI Engineer
+🏔️ Har contribution ek pahad ········ ✈️ Plane sabse unchi choti par ········ 🎯 Manzil: AI Engineer
 
 <img src="https://img.shields.io/badge/Flight-AI--ML--2026-42d392?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Altitude-Rising-ff6ec7?style=for-the-badge" />
