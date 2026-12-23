@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=667EEA&center=true&vCenter=true&width=600&lines=Building+practical+AI+systems;Machine+Learning+%7C+NLP+%7C+GenAI;HR+to+AI%2FML+journey;Learning+in+public" alt="Typing SVG" />
 
-<img src="https://media.giphy.com/media/3o7aCTPPm4OHfRLSH6/giphy.gif" width="180" alt="Dragon" />
+<img src="https://media.tenor.com/2roX3uxz_68AAAAC/dragon-flying.gif" width="180" alt="Dragon" />
 
 <br/>
 
