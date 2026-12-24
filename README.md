@@ -42,6 +42,17 @@ Built with Python, FastAPI, scikit-learn, and sentence-transformers. Tested loca
 
 ---
 
+
+## 💬 Quick Intro
+
+> **Hey! Quick intro!**
+>
+> 🧑‍💻 **What do you build?** — AI systems that solve real problems, like my Swiggy Care Copilot
+>
+> 🛠️ **Tech you reach for?** — Python, FastAPI, scikit-learn, RAG, LLMs
+>
+> 🎯 **And right now?** — Learning AI/ML at Vishlesan iHub, IIT Patna
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -77,6 +88,15 @@ Built with Python, FastAPI, scikit-learn, and sentence-transformers. Tested loca
 ---
 
 
+
+
+## 🏆 Trophy Cabinet
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=ashutoshkhanna5-cell&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&column=7" width="95%" />
+
+</div>
 
 ## 🏔️ Contribution Mountains
 
